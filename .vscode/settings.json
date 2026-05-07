@@ -1,6 +1,6 @@
 {
-  "python.testing.unittestEnabled": true,
-  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
   "python.testing.unittestArgs": [
     "-v",
     "-s",
@@ -8,5 +8,8 @@
     "-p",
     "tests.py"
   ],
-  "python.envFile": "${workspaceFolder}/.env.example"
+  "python.envFile": "${workspaceFolder}/.env.example",
+  "python.testing.pytestArgs": [
+    "."
+  ]
 }

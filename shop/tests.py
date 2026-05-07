@@ -12,6 +12,15 @@ def test_homepage_loads(client):
 	assert "shop/home.html" in [t.name for t in response.templates]
 
 
+@pytest.mark.django_db
+def test_dashboard_loads(client):
+	response = client.get(reverse("dashboard"))
+
+	assert response.status_code == 200
+	assert "shop/dashboard.html" in [t.name for t in response.templates]
+	assert b"Internal Monitoring Dashboard" in response.content
+
+
 @pytest.fixture
 def product(db):
 	return Product.objects.create(

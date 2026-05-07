@@ -1,6 +1,7 @@
 from django.urls import path
 
 from .views import (
+    DashboardView,
     HomePageView,
     OrderCreateView,
     OrderDeleteView,
@@ -16,6 +17,7 @@ from .views import (
 
 urlpatterns = [
     path("", HomePageView.as_view(), name="home"),
+    path("internal/dashboard/", DashboardView.as_view(), name="dashboard"),
     path("products/", ProductListView.as_view(), name="product_list"),
     path("products/new/", ProductCreateView.as_view(), name="product_create"),
     path("products/<int:pk>/", ProductDetailView.as_view(), name="product_detail"),

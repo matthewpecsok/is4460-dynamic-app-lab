@@ -1,0 +1,12 @@
+{
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": [
+    "-v",
+    "-s",
+    "./shop",
+    "-p",
+    "tests.py"
+  ],
+  "python.envFile": "${workspaceFolder}/.env.example"
+}

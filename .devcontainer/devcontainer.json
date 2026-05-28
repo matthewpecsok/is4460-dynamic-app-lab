@@ -5,8 +5,10 @@
   "customizations": {
     "vscode": {
       "extensions": [
+        "OpenAI.chatgpt",
         "ms-python.python",
         "ms-python.vscode-pylance",
+        "ms-python.debugpy",
         "GitHub.copilot",
         "GitHub.copilot-chat"
       ]
